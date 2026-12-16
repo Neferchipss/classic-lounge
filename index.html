@@ -1,6 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
 	<head>
+<script>/* Put into the page by scripts/export_web.py */
+(()=>{
+/* 1. GitHub refuses files over 100 MB: index.pck travels in parts and is joined here */
+const PARTS=2, get=window.fetch.bind(window);
+window.fetch=(u,o)=>{const n=String(u&&u.url||u);if(PARTS<2||!/index\.pck(\?|$)/.test(n))return get(u,o);
+ const all=[...Array(PARTS).keys()].map(k=>get(n.replace('index.pck','index.pck.'+k),o));
+ return all[0].then(f=>{if(!f.ok)return f;let k=0,r=f.body.getReader();return new Response(new ReadableStream({async pull(c){for(;;){const x=await r.read();if(!x.done){c.enqueue(x.value);return}if(++k>=PARTS){c.close();return}const p=await all[k];if(!p.ok){c.error(new Error('part '+k+' '+p.status));return}r=p.body.getReader()}}}),{status:200,headers:{'Content-Type':'application/octet-stream'}})})};
+/* 2. headset: full sharpness in the middle, less at the edge of the view, as the headset's own apps do. ?fov=0..1 tries another strength, ?sharp=0.8 a smaller picture */
+const q=new URLSearchParams(location.search), num=(k,d)=>q.has(k)?+q.get(k):d;
+if(window.XRWebGLBinding&&XRWebGLBinding.prototype.createProjectionLayer){const make=XRWebGLBinding.prototype.createProjectionLayer;
+ XRWebGLBinding.prototype.createProjectionLayer=function(i){const l=make.call(this,Object.assign({},i,{scaleFactor:num('sharp',1)}));try{l.fixedFoveation=num('fov',0.7)}catch(e){}return l}}
+/* 3. how smooth was it? Counts pictures per second in the headset; the last visit shows at the top of the page with ?stats */
+if(window.XRSession){const raf=XRSession.prototype.requestAnimationFrame;let last=0,g=[],from=0;XRSession.prototype.requestAnimationFrame=function(cb){return raf.call(this,(t,f)=>{if(last&&t>last){g.push(t-last);if(!from)from=t;if(g.length%90===0){const w=g.slice(-90),s=JSON.parse(sessionStorage.vr||'[]');s.push([Math.round((t-from)/1000),Math.round(90000/w.reduce((a,b)=>a+b)),Math.round(Math.max(...w))]);sessionStorage.vr=JSON.stringify(s.slice(-60))}}last=t;cb(t,f)})}}
+if(q.has('stats'))addEventListener('load',()=>{const s=JSON.parse(sessionStorage.vr||'[]');const d=document.createElement('div');d.style.cssText='position:fixed;z-index:9;top:0;left:0;right:0;background:#170909;color:#fff2db;font:16px sans-serif;padding:8px';
+ if(s.length){const f=s.map(x=>x[1]);d.textContent='Last VR visit: '+Math.round(f.reduce((a,b)=>a+b)/f.length)+' pictures a second, slowest stretch '+Math.min(...f)+', longest hang '+(Math.max(...s.map(x=>x[2]))/1000).toFixed(1)+' s  |  second:speed '+s.map(x=>x[0]+':'+x[1]).join(' ')}else d.textContent='No VR visit measured yet';document.body.append(d)});
+})();
+</script>
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0">
 		<title>An Evening Above Paris</title>
@@ -111,7 +128,7 @@ body {
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":100980448,"index.wasm":39509339},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":110011296,"index.wasm":39509339},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
