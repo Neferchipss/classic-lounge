@@ -2,6 +2,9 @@
 
 A VR experience for Meta Quest, made in Godot 4.7: a lift ride up the Eiffel Tower at sunset, ending with a toast over Paris.
 
+## Try it on a Quest
+Download `EveningAboveParis.apk` from [Releases](https://github.com/Neferchipss/classic-lounge/releases/latest) and sideload it (developer mode on): `adb install -r EveningAboveParis.apk`, or drag it into SideQuest. It shows up under Unknown Sources. Test build, signed with a test key: not for the Meta store.
+
 ## Open it
 1. Install **Godot 4.7 stable** (standard build, not .NET).
 2. Clone this repo and open `godot/project.godot` in Godot.
