@@ -1,0 +1,27 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/tower_baked.gdshader" id="1_gyjoj"]
+[ext_resource type="Texture2D" path="res://assets/world/tower_pbr/textures/T_Iron_BC.png" id="2_pyqnr"]
+[ext_resource type="Texture2D" path="res://assets/world/probes/cabin.res" id="3_bcxv8"]
+[ext_resource type="Texture2D" path="res://assets/world/tower_bake/LM_Cabin.png" id="4_vh23i"]
+[ext_resource type="Texture2D" path="res://assets/world/tower_pbr/textures/T_Iron_N.png" id="5_ubqtg"]
+[ext_resource type="Texture2D" path="res://assets/world/tower_pbr/textures/T_Iron_ORM.png" id="6_j6q6n"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_gyjoj")
+shader_parameter/env = ExtResource("3_bcxv8")
+shader_parameter/bc = ExtResource("2_pyqnr")
+shader_parameter/nrm = ExtResource("5_ubqtg")
+shader_parameter/orm = ExtResource("6_j6q6n")
+shader_parameter/tint = Color(0.85, 0.75, 0.63, 1)
+shader_parameter/gain = null
+shader_parameter/flat_rough = null
+shader_parameter/rough_mul = 0.55
+shader_parameter/metal = null
+shader_parameter/emit = null
+shader_parameter/bump = 0.3
+shader_parameter/top_fade = null
+shader_parameter/calm_sky = null
+shader_parameter/paint_mul = null
+shader_parameter/lm = ExtResource("4_vh23i")

@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/drink_glass.gd" id="1"]
+
+[node name="GlassRuby" type="Node3D"]
+script = ExtResource("1")
+stain = Color(0.62, 0.012, 0.06, 1)

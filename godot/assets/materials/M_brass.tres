@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/cabin.gdshader" id="1_kmhtn"]
+[ext_resource type="Texture2D" path="res://assets/world/probes/cabin.res" id="2_gatrp"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_kmhtn")
+shader_parameter/env = ExtResource("2_gatrp")
+shader_parameter/colour = Color(0.58, 0.39, 0.17, 1)
+shader_parameter/rough = 0.4
+shader_parameter/metal = 0.6
+shader_parameter/emit = Color(0, 0, 0, 1)
+shader_parameter/energy = 0.0

@@ -1,0 +1,27 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/tower_baked.gdshader" id="1_acbex"]
+[ext_resource type="Texture2D" path="res://assets/world/tower_pbr/textures/T_CabinFloor_BC.png" id="2_81ab1"]
+[ext_resource type="Texture2D" path="res://assets/world/probes/cabin.res" id="3_cvulb"]
+[ext_resource type="Texture2D" path="res://assets/world/tower_bake/LM_Cabin.png" id="4_j68yp"]
+[ext_resource type="Texture2D" path="res://assets/world/tower_pbr/textures/T_CabinFloor_N.png" id="5_n0oo2"]
+[ext_resource type="Texture2D" path="res://assets/world/tower_pbr/textures/T_CabinFloor_ORM.png" id="6_d3sv6"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_acbex")
+shader_parameter/env = ExtResource("3_cvulb")
+shader_parameter/bc = ExtResource("2_81ab1")
+shader_parameter/nrm = ExtResource("5_n0oo2")
+shader_parameter/orm = ExtResource("6_d3sv6")
+shader_parameter/tint = null
+shader_parameter/gain = 1.6
+shader_parameter/flat_rough = null
+shader_parameter/rough_mul = 0.85
+shader_parameter/metal = null
+shader_parameter/emit = null
+shader_parameter/bump = null
+shader_parameter/top_fade = null
+shader_parameter/calm_sky = null
+shader_parameter/paint_mul = null
+shader_parameter/lm = ExtResource("4_j68yp")

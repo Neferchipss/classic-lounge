@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/cabin.gdshader" id="1_vjm23"]
+[ext_resource type="Texture2D" path="res://assets/world/probes/cabin.res" id="2_rty1k"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_vjm23")
+shader_parameter/env = ExtResource("2_rty1k")
+shader_parameter/colour = Color(1, 0.8, 0.5, 1)
+shader_parameter/rough = 0.5
+shader_parameter/metal = 0.0
+shader_parameter/emit = Color(1, 0.62, 0.28, 1)
+shader_parameter/energy = 2.2

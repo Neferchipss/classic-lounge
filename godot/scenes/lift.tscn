@@ -1,0 +1,52 @@
+[gd_scene format=4]
+
+[ext_resource type="Script" path="res://scripts/lift.gd" id="1_8tce5"]
+[ext_resource type="Script" path="res://scripts/tower_pbr.gd" id="2_3yam7"]
+[ext_resource type="PackedScene" path="res://assets/world/tower_bake/SM_Lift_Cabin_Baked.glb" id="3_74r23"]
+[ext_resource type="Material" path="res://assets/materials/M_brass.tres" id="6_ncuuq"]
+[ext_resource type="Script" path="res://scripts/toast.gd" id="10_3lydy"]
+[ext_resource type="PackedScene" path="res://scenes/props/glass_gold.tscn" id="11_31nby"]
+[ext_resource type="PackedScene" path="res://scenes/props/glass_ruby.tscn" id="12_gnk2e"]
+[ext_resource type="FontFile" path="res://assets/fonts/PlayfairDisplay.ttf" id="13_ok4y7"]
+[ext_resource type="Material" path="res://assets/materials/M_brand.tres" id="14_ph5b4"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_02u4i"]
+size = Vector2(1.3, 0.27857143)
+
+[node name="Lift" type="Node3D" unique_id=1373154173]
+script = ExtResource("1_8tce5")
+
+[node name="Cabin" type="Node3D" parent="." unique_id=996425378]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3334525, 0, 2.5834525)
+script = ExtResource("2_3yam7")
+sub = "Cabin/"
+
+[node name="SM_Lift_Cabin_Baked" type="Node3D" parent="Cabin" unique_id=1527631976 instance=ExtResource("3_74r23")]
+
+[node name="Button" type="Node3D" parent="." unique_id=1354054702]
+
+[node name="Toast" type="Node3D" parent="." unique_id=513291619]
+script = ExtResource("10_3lydy")
+
+[node name="GlassHers" parent="Toast" unique_id=963977439 instance=ExtResource("12_gnk2e")]
+
+[node name="GlassGuests" parent="Toast" unique_id=1555859397 instance=ExtResource("11_31nby")]
+
+[node name="Prompt" type="Label3D" parent="." unique_id=2104294951]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 1.06)
+pixel_size = 0.00115
+no_depth_test = true
+render_priority = 20
+outline_render_priority = 19
+modulate = Color(1, 0.95, 0.86, 1)
+outline_modulate = Color(0.12, 0.04, 0.03, 0.6)
+font = ExtResource("13_ok4y7")
+font_size = 96
+outline_size = 26
+
+[node name="Brand" type="MeshInstance3D" parent="." unique_id=132285160]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.62, -0.97)
+material_override = ExtResource("14_ph5b4")
+cast_shadow = 0
+mesh = SubResource("QuadMesh_02u4i")
+

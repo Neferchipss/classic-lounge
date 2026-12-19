@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/tower.gdshader" id="1_tme74"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_tme74")
+shader_parameter/iron = null
+shader_parameter/keep_colour = null

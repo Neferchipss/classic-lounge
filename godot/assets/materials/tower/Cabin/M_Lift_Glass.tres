@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/cabin_glass_window.gdshader" id="1_ltr4f"]
+[ext_resource type="Texture2D" path="res://assets/world/probes/cabin.res" id="2_8prir"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_ltr4f")
+shader_parameter/env = ExtResource("2_8prir")

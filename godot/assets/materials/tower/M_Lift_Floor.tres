@@ -1,0 +1,28 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/tower_pbr.gdshader" id="1_egesl"]
+[ext_resource type="Texture2D" path="res://assets/world/tower_pbr/textures/T_Terrace_BC.png" id="2_ujplj"]
+[ext_resource type="Texture2D" path="res://assets/world/probes/tower.res" id="3_00hgs"]
+[ext_resource type="Texture2D" path="res://assets/world/tower_pbr/textures/T_Terrace_N.png" id="4_fnpx5"]
+[ext_resource type="Texture2D" path="res://assets/world/tower_pbr/textures/T_Terrace_ORM.png" id="5_0afrm"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_egesl")
+shader_parameter/env = ExtResource("3_00hgs")
+shader_parameter/bc = ExtResource("2_ujplj")
+shader_parameter/nrm = ExtResource("4_fnpx5")
+shader_parameter/orm = ExtResource("5_0afrm")
+shader_parameter/tint = null
+shader_parameter/gain = null
+shader_parameter/lamps = 0.5
+shader_parameter/flat_rough = null
+shader_parameter/rough_mul = null
+shader_parameter/metal = null
+shader_parameter/self_light = null
+shader_parameter/emit = null
+shader_parameter/bump = null
+shader_parameter/paint_mul = null
+shader_parameter/facade = null
+shader_parameter/rust = null
+shader_parameter/grime = null

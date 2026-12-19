@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/cabin.gdshader" id="1_ldu53"]
+[ext_resource type="Texture2D" path="res://assets/world/probes/cabin.res" id="2_0mhik"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_ldu53")
+shader_parameter/env = ExtResource("2_0mhik")
+shader_parameter/colour = Color(0.15, 0.065, 0.03, 1)
+shader_parameter/rough = 0.6
+shader_parameter/metal = 0.0
+shader_parameter/emit = Color(0, 0, 0, 1)
+shader_parameter/energy = 0.0

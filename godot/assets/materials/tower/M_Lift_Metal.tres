@@ -1,0 +1,22 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/tower_pbr.gdshader" id="1_a7cs4"]
+[ext_resource type="Texture2D" path="res://assets/world/probes/tower.res" id="2_b88u6"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_a7cs4")
+shader_parameter/env = ExtResource("2_b88u6")
+shader_parameter/tint = Color(0.80946815, 0.7977378, 0.77970624, 1)
+shader_parameter/gain = null
+shader_parameter/lamps = null
+shader_parameter/flat_rough = 0.24
+shader_parameter/rough_mul = null
+shader_parameter/metal = 1.0
+shader_parameter/self_light = null
+shader_parameter/emit = null
+shader_parameter/bump = null
+shader_parameter/paint_mul = null
+shader_parameter/facade = null
+shader_parameter/rust = null
+shader_parameter/grime = null

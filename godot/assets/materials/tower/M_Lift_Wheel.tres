@@ -1,0 +1,28 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/tower_pbr.gdshader" id="1_r3vcn"]
+[ext_resource type="Texture2D" path="res://assets/world/tower_pbr/textures/T_Iron_BC.png" id="2_u1gjv"]
+[ext_resource type="Texture2D" path="res://assets/world/probes/tower.res" id="3_u3xp2"]
+[ext_resource type="Texture2D" path="res://assets/world/tower_pbr/textures/T_Iron_N.png" id="4_r1cl0"]
+[ext_resource type="Texture2D" path="res://assets/world/tower_pbr/textures/T_Iron_ORM.png" id="5_lf6r4"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_r3vcn")
+shader_parameter/env = ExtResource("3_u3xp2")
+shader_parameter/bc = ExtResource("2_u1gjv")
+shader_parameter/nrm = ExtResource("4_r1cl0")
+shader_parameter/orm = ExtResource("5_lf6r4")
+shader_parameter/tint = Color(0.735357, 0.32272613, 0.17184411, 1)
+shader_parameter/gain = null
+shader_parameter/lamps = null
+shader_parameter/flat_rough = null
+shader_parameter/rough_mul = 0.75
+shader_parameter/metal = null
+shader_parameter/self_light = null
+shader_parameter/emit = null
+shader_parameter/bump = 0.5
+shader_parameter/paint_mul = null
+shader_parameter/facade = null
+shader_parameter/rust = null
+shader_parameter/grime = null

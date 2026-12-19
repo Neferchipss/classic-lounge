@@ -1,0 +1,65 @@
+{
+  "_about": "Storyboard pacing. 'dur' = seconds from the storyboard. A beat with a 'gate' also waits for the guest, then runs at least 'after' more seconds. 'nudge' = repeat the prompt every N s. 'assist' = after N s the experience does it for the guest (0 = never).",
+  "ride_settle": 3.0,
+  "beats": [
+    {"id": "aerial", "dur": 11.5, "events": [
+      {"at": 0.0, "do": "bed", "arg": "bed_aerial", "fade": 0.1},
+      {"at": 0.0, "do": "fade_in", "arg": 3.5},
+      {"at": 3.2, "do": "title", "to": 1.0, "arg": 1.8},
+      {"at": 10.0, "do": "title", "to": 0.0, "arg": 1.2},
+      {"at": 10.2, "do": "fade_out", "arg": 1.2}
+    ]},
+    {"id": "terms", "dur": 7.5, "events": [
+      {"at": 4.85, "do": "bed", "arg": "bed_square", "fade": 0.5, "out": 4.0},
+      {"at": 0.3, "do": "terms", "to": 1.0, "arg": 0.9},
+      {"at": 6.4, "do": "terms", "to": 0.0, "arg": 0.8}
+    ]},
+    {"id": "welcome", "dur": 7, "events": [
+      {"at": 0.0, "do": "fade_in", "arg": 2.2},
+      {"at": 2.2, "do": "vo", "arg": "vo_01"}
+    ]},
+    {"id": "look_up", "dur": 8, "events": [
+      {"at": 0.0, "do": "prompt", "arg": "Look up."},
+      {"at": 2.2, "do": "gaze", "arg": 0.76},
+      {"at": 1.4, "do": "vo", "arg": "vo_02"},
+      {"at": 2.8, "do": "prompt", "arg": ""},
+      {"at": 7.1, "do": "fade_out", "arg": 0.8}
+    ]},
+    {"id": "approach", "dur": 17, "events": [
+      {"at": 0.0, "do": "bed", "arg": "bed_walk", "fade": 0.5, "out": 1.0},
+      {"at": 0.0, "do": "set_off"},
+      {"at": 3.2, "do": "gate_open"}
+    ]},
+    {"id": "step_inside", "dur": 10, "gate": "inside", "after": 3.0, "nudge": 10, "assist": 0, "events": [
+      {"at": 0.0, "do": "prompt", "arg": "Step inside.", "xr": "Step inside,\nwalk in with the stick, or %s."},
+      {"at": 1.0, "do": "vo", "arg": "vo_03"}
+    ]},
+    {"id": "ascend", "dur": 7, "gate": "pressed", "after": 3.0, "nudge": 8, "assist": 15, "events": [
+      {"at": 0.0, "do": "button_ready"},
+      {"at": 0.2, "do": "prompt", "arg": "Turn to the river,\nand press to ascend.", "key": "(hold E)", "xr": "Press the button,\nor %s."},
+      {"at": 0.8, "do": "vo", "arg": "vo_04"}
+    ]},
+    {"id": "paris_unfolds", "dur": 27, "events": [
+      {"at": 0.0, "do": "prompt", "arg": "Look around."},
+      {"at": 1.5, "do": "vo", "arg": "vo_05"},
+      {"at": 5.0, "do": "prompt", "arg": ""}
+    ]},
+    {"id": "sundown", "dur": 13, "events": [
+      {"at": 3.9, "do": "bed", "arg": "bed_toast", "fade": 1.0, "out": 3.0},
+      {"at": 5.0, "do": "vo", "arg": "vo_06"}
+    ]},
+    {"id": "toast", "dur": 3, "gate": "toasted", "after": 3.5, "nudge": 9, "assist": 14, "events": [
+      {"at": 0.0, "do": "sfx", "arg": "glass_cue", "db": -6, "at_node": "tray"},
+      {"at": 0.2, "do": "glasses_in"}
+    ]},
+    {"id": "signature", "dur": 7, "events": [
+      {"at": 0.0, "do": "brand_in"},
+      {"at": 5.2, "do": "brand_out", "arg": 1.6}
+    ]},
+    {"id": "farewell", "dur": 10, "events": [
+      {"at": 0.0, "do": "glasses_out"},
+      {"at": 1.0, "do": "vo", "arg": "vo_09"},
+      {"at": 4.0, "do": "prompt", "arg": "Your journey is complete.\nPlease wait for assistance\nbefore removing your headset."}
+    ]}
+  ]
+}

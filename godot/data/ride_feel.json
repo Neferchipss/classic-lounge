@@ -1,0 +1,30 @@
+{
+ "_about": "What the guest hears and feels in the moving lift. at = height of the cabin floor in metres. sound = assets/audio/<name>.wav (_1, _2 = takes, picked in turn). shake = how hard the cabin jumps, in mm. buzz = controllers, 0 to 1. The guest's own view never moves. Times for the sound team: scripts/ride_cues.py",
+ "sounds": false,
+ "strength": 1.0,
+ "start": {"sound": "ride_start", "db": -2, "shake": 4.0, "buzz": 0.7},
+ "rumble": {"sound": "ride_rumble", "db": -9, "shake": 0.7},
+ "wind": {"sound": "ride_wind", "db": -12, "from": 59.0, "full": 96.0},
+ "stop": {"sound": "ride_stop", "db": -7, "before_end": 5.0},
+ "arrive": {"sound": "ride_arrive", "db": -5, "shake": 2.0, "buzz": 0.45},
+ "passing": [
+  {"at": 4.2, "sound": "ride_exit", "db": -5, "shake": 1.5, "buzz": 0.3},
+  {"at": 10.1, "sound": "ride_tie", "db": -13, "shake": 0.8, "buzz": 0.12},
+  {"at": 15.1, "sound": "ride_tie", "db": -16, "shake": 0.8, "buzz": 0.12},
+  {"at": 20.6, "sound": "ride_tie", "db": -16, "shake": 0.8, "buzz": 0.12},
+  {"at": 25.6, "sound": "ride_tie", "db": -13, "shake": 0.8, "buzz": 0.12},
+  {"at": 31.1, "sound": "ride_tie", "db": -13, "shake": 0.8, "buzz": 0.12},
+  {"at": 36.6, "sound": "ride_tie", "db": -13, "shake": 0.8, "buzz": 0.12},
+  {"at": 41.6, "sound": "ride_tie", "db": -13, "shake": 0.8, "buzz": 0.12},
+  {"at": 46.0, "sound": "ride_shaft", "db": -5, "shake": 2.2, "buzz": 0.4},
+  {"at": 58.8, "sound": "ride_reveal", "db": -6, "shake": 1.2, "buzz": 0.2},
+  {"at": 65.1, "sound": "ride_beam", "db": -8, "shake": 1.6, "buzz": 0.3},
+  {"at": 70.0, "sound": "ride_creak", "db": -12, "shake": 0.5, "buzz": 0.0},
+  {"at": 77.1, "sound": "ride_beam", "db": -7, "shake": 1.9, "buzz": 0.35},
+  {"at": 82.2, "sound": "ride_creak", "db": -12, "shake": 0.5, "buzz": 0.0},
+  {"at": 88.1, "sound": "ride_beam", "db": -7, "shake": 1.9, "buzz": 0.35},
+  {"at": 93.8, "sound": "ride_creak", "db": -11, "shake": 0.5, "buzz": 0.0},
+  {"at": 98.1, "sound": "ride_beam", "db": -6, "shake": 2.2, "buzz": 0.4},
+  {"at": 101.1, "sound": "ride_beam", "db": -8, "shake": 1.6, "buzz": 0.3}
+ ]
+}

@@ -1,0 +1,97 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/tower_pbr.gd" id="1_clbn6"]
+[ext_resource type="PackedScene" path="res://assets/world/tower_pbr/SM_Level1_Restaurant.glb" id="2_pa4dj"]
+[ext_resource type="PackedScene" path="res://assets/world/tower_pbr/SM_Level2_JulesVerne.glb" id="3_uggv6"]
+[ext_resource type="PackedScene" path="res://assets/world/tower_pbr/SM_LiftA_Cabin.glb" id="4_gjy3n"]
+[ext_resource type="PackedScene" path="res://assets/world/tower_pbr/SM_LiftA_Rails.glb" id="5_trc4r"]
+[ext_resource type="PackedScene" path="res://assets/world/tower_pbr/SM_LiftB_Rails.glb" id="6_yohy5"]
+[ext_resource type="PackedScene" path="res://assets/world/tower_pbr/SM_LiftC_Cabin.glb" id="7_uhg8x"]
+[ext_resource type="PackedScene" path="res://assets/world/tower_pbr/SM_LiftC_Rails.glb" id="8_1qacc"]
+[ext_resource type="PackedScene" path="res://assets/world/tower_pbr/SM_LiftSummit_Shaft.glb" id="9_q5qdn"]
+[ext_resource type="PackedScene" path="res://assets/world/tower_pbr/SM_Second_Floor_Landing.glb" id="10_da505"]
+[ext_resource type="PackedScene" path="res://assets/world/tower_pbr/SM_Shafts_Lift.glb" id="11_q437l"]
+[ext_resource type="PackedScene" path="res://assets/world/tower_pbr/SM_Tower_Legs_ParkLeft.glb" id="12_stsfu"]
+[ext_resource type="PackedScene" path="res://assets/world/tower_pbr/SM_Tower_Legs_ParkRight.glb" id="13_wthex"]
+[ext_resource type="PackedScene" path="res://assets/world/tower_pbr/SM_Tower_Legs_RiverLeft.glb" id="14_8ud5w"]
+[ext_resource type="PackedScene" path="res://assets/world/tower_pbr/SM_Tower_Legs_RiverRight.glb" id="15_rmeso"]
+[ext_resource type="PackedScene" path="res://assets/world/tower_pbr/SM_Tower_Level1_ParkLeft.glb" id="16_52p3y"]
+[ext_resource type="PackedScene" path="res://assets/world/tower_pbr/SM_Tower_Level1_ParkRight.glb" id="17_xmanw"]
+[ext_resource type="PackedScene" path="res://assets/world/tower_pbr/SM_Tower_Level1_RiverLeft.glb" id="18_hk3g5"]
+[ext_resource type="PackedScene" path="res://assets/world/tower_pbr/SM_Tower_Level1_RiverRight.glb" id="19_d87e7"]
+[ext_resource type="PackedScene" path="res://assets/world/tower_pbr/SM_Tower_Level2_ParkLeft.glb" id="20_ofq37"]
+[ext_resource type="PackedScene" path="res://assets/world/tower_pbr/SM_Tower_Level2_ParkRight.glb" id="21_4ol0r"]
+[ext_resource type="PackedScene" path="res://assets/world/tower_pbr/SM_Tower_Level2_RiverLeft.glb" id="22_nrl52"]
+[ext_resource type="PackedScene" path="res://assets/world/tower_pbr/SM_Tower_Level2_RiverRight.glb" id="23_01vin"]
+[ext_resource type="PackedScene" path="res://assets/world/tower_pbr/SM_Tower_Mid_ParkLeft.glb" id="24_3lxbp"]
+[ext_resource type="PackedScene" path="res://assets/world/tower_pbr/SM_Tower_Mid_ParkRight.glb" id="25_jgcfy"]
+[ext_resource type="PackedScene" path="res://assets/world/tower_pbr/SM_Tower_Mid_RiverLeft.glb" id="26_w11x7"]
+[ext_resource type="PackedScene" path="res://assets/world/tower_pbr/SM_Tower_Mid_RiverRight.glb" id="27_r483b"]
+[ext_resource type="PackedScene" path="res://assets/world/tower_pbr/SM_Tower_Spire.glb" id="28_a58hw"]
+[ext_resource type="PackedScene" path="res://assets/world/tower_pbr/SM_Tower_Summit.glb" id="29_nvcyw"]
+[ext_resource type="PackedScene" path="res://assets/world/tower_bake/SM_Boarding_Hall_Baked.glb" id="30_lnrv1"]
+
+[node name="Tower" type="Node3D" unique_id=1860211391]
+script = ExtResource("1_clbn6")
+
+[node name="SM_Level1_Restaurant" type="Node3D" parent="." unique_id=142653205 instance=ExtResource("2_pa4dj")]
+
+[node name="SM_Level2_JulesVerne" type="Node3D" parent="." unique_id=1737809454 instance=ExtResource("3_uggv6")]
+
+[node name="SM_LiftA_Cabin" type="Node3D" parent="." unique_id=379644061 instance=ExtResource("4_gjy3n")]
+
+[node name="SM_LiftA_Rails" type="Node3D" parent="." unique_id=1063975761 instance=ExtResource("5_trc4r")]
+
+[node name="SM_LiftB_Rails" type="Node3D" parent="." unique_id=123057712 instance=ExtResource("6_yohy5")]
+
+[node name="SM_LiftC_Cabin" type="Node3D" parent="." unique_id=1539545352 instance=ExtResource("7_uhg8x")]
+
+[node name="SM_LiftC_Rails" type="Node3D" parent="." unique_id=46635449 instance=ExtResource("8_1qacc")]
+
+[node name="SM_LiftSummit_Shaft" type="Node3D" parent="." unique_id=1529219725 instance=ExtResource("9_q5qdn")]
+
+[node name="SM_Second_Floor_Landing" type="Node3D" parent="." unique_id=1098350226 instance=ExtResource("10_da505")]
+
+[node name="SM_Shafts_Lift" type="Node3D" parent="." unique_id=444660212 instance=ExtResource("11_q437l")]
+
+[node name="SM_Tower_Legs_ParkLeft" type="Node3D" parent="." unique_id=1697320571 instance=ExtResource("12_stsfu")]
+
+[node name="SM_Tower_Legs_ParkRight" type="Node3D" parent="." unique_id=1556816522 instance=ExtResource("13_wthex")]
+
+[node name="SM_Tower_Legs_RiverLeft" type="Node3D" parent="." unique_id=965958085 instance=ExtResource("14_8ud5w")]
+
+[node name="SM_Tower_Legs_RiverRight" type="Node3D" parent="." unique_id=1716013215 instance=ExtResource("15_rmeso")]
+
+[node name="SM_Tower_Level1_ParkLeft" type="Node3D" parent="." unique_id=2117515719 instance=ExtResource("16_52p3y")]
+
+[node name="SM_Tower_Level1_ParkRight" type="Node3D" parent="." unique_id=1460895180 instance=ExtResource("17_xmanw")]
+
+[node name="SM_Tower_Level1_RiverLeft" type="Node3D" parent="." unique_id=1151161264 instance=ExtResource("18_hk3g5")]
+
+[node name="SM_Tower_Level1_RiverRight" type="Node3D" parent="." unique_id=1074770270 instance=ExtResource("19_d87e7")]
+
+[node name="SM_Tower_Level2_ParkLeft" type="Node3D" parent="." unique_id=1480982363 instance=ExtResource("20_ofq37")]
+
+[node name="SM_Tower_Level2_ParkRight" type="Node3D" parent="." unique_id=1148714636 instance=ExtResource("21_4ol0r")]
+
+[node name="SM_Tower_Level2_RiverLeft" type="Node3D" parent="." unique_id=477924375 instance=ExtResource("22_nrl52")]
+
+[node name="SM_Tower_Level2_RiverRight" type="Node3D" parent="." unique_id=240862444 instance=ExtResource("23_01vin")]
+
+[node name="SM_Tower_Mid_ParkLeft" type="Node3D" parent="." unique_id=1937866193 instance=ExtResource("24_3lxbp")]
+
+[node name="SM_Tower_Mid_ParkRight" type="Node3D" parent="." unique_id=757769904 instance=ExtResource("25_jgcfy")]
+
+[node name="SM_Tower_Mid_RiverLeft" type="Node3D" parent="." unique_id=1205705972 instance=ExtResource("26_w11x7")]
+
+[node name="SM_Tower_Mid_RiverRight" type="Node3D" parent="." unique_id=1403901277 instance=ExtResource("27_r483b")]
+
+[node name="SM_Tower_Spire" type="Node3D" parent="." unique_id=1063427872 instance=ExtResource("28_a58hw")]
+
+[node name="SM_Tower_Summit" type="Node3D" parent="." unique_id=1787294353 instance=ExtResource("29_nvcyw")]
+
+[node name="Hall" type="Node3D" parent="." unique_id=6010494]
+script = ExtResource("1_clbn6")
+sub = "Hall/"
+
+[node name="SM_Boarding_Hall_Baked" type="Node3D" parent="Hall" unique_id=1295219231 instance=ExtResource("30_lnrv1")]

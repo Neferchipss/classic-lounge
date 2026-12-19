@@ -1,0 +1,21 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/tower_baked.gdshader" id="1_rnjto"]
+[ext_resource type="Texture2D" path="res://assets/world/probes/hall.res" id="2_k4afr"]
+[ext_resource type="Texture2D" path="res://assets/world/tower_bake/LM_Hall.png" id="3_cbprj"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_rnjto")
+shader_parameter/env = ExtResource("2_k4afr")
+shader_parameter/tint = Color(1, 0.955, 0.89, 1)
+shader_parameter/gain = null
+shader_parameter/flat_rough = 0.5
+shader_parameter/rough_mul = null
+shader_parameter/metal = null
+shader_parameter/emit = 7.0
+shader_parameter/bump = null
+shader_parameter/top_fade = null
+shader_parameter/calm_sky = 1.0
+shader_parameter/paint_mul = null
+shader_parameter/lm = ExtResource("3_cbprj")

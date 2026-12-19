@@ -1,0 +1,76 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/director.gd" id="1_eb6dy"]
+[ext_resource type="Material" path="res://assets/materials/M_sky.tres" id="2_trceg"]
+[ext_resource type="PackedScene" path="res://scenes/world/city_cloud.tscn" id="3_a8y0u"]
+[ext_resource type="Script" path="res://scripts/tower.gd" id="4_jkv2x"]
+[ext_resource type="PackedScene" path="res://scenes/lift.tscn" id="7_dp3eg"]
+[ext_resource type="Script" path="res://scripts/lift.gd" id="8_0ld40"]
+[ext_resource type="Script" path="res://scripts/rig.gd" id="9_gqmmt"]
+[ext_resource type="Material" path="res://assets/materials/M_veil.tres" id="10_yc10j"]
+[ext_resource type="Script" path="res://scripts/hand.gd" id="11_jscy8"]
+[ext_resource type="Material" path="res://assets/materials/M_glove.tres" id="12_pm3ni"]
+[ext_resource type="PackedScene" path="res://scenes/world/centre.tscn" id="13_centre"]
+
+[sub_resource type="Sky" id="Sky_y6deb"]
+sky_material = ExtResource("2_trceg")
+process_mode = 1
+radiance_size = 2
+
+[sub_resource type="Environment" id="Environment_og1vs"]
+background_mode = 2
+tonemap_mode = 3
+sky = SubResource("Sky_y6deb")
+ambient_light_source = 1
+reflected_light_source = 1
+
+[sub_resource type="SphereMesh" id="SphereMesh_2wyq8"]
+radius = 0.3
+height = 0.6
+radial_segments = 16
+rings = 8
+
+[node name="Main" type="Node3D" unique_id=68329728]
+script = ExtResource("1_eb6dy")
+
+[node name="Environment" type="WorldEnvironment" parent="." unique_id=1851771800]
+environment = SubResource("Environment_og1vs")
+
+[node name="City" type="Node3D" parent="." unique_id=226144197 instance=ExtResource("3_a8y0u")]
+
+[node name="Centre" type="Node3D" parent="." instance=ExtResource("13_centre")]
+
+[node name="Tower" type="Node3D" parent="." unique_id=55392877]
+script = ExtResource("4_jkv2x")
+
+[node name="Lift" type="Node3D" parent="." unique_id=1373154173 instance=ExtResource("7_dp3eg")]
+script = ExtResource("8_0ld40")
+
+[node name="Rig" type="XROrigin3D" parent="." unique_id=1639887859]
+script = ExtResource("9_gqmmt")
+
+[node name="Camera" type="XRCamera3D" parent="Rig" unique_id=112431181]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.66, 0)
+far = 22000.0
+
+[node name="Veil" type="MeshInstance3D" parent="Rig/Camera" unique_id=1931844064]
+material_override = ExtResource("10_yc10j")
+cast_shadow = 0
+mesh = SubResource("SphereMesh_2wyq8")
+
+[node name="CtrlL" type="XRController3D" parent="Rig" unique_id=1372464909]
+tracker = &"left_hand"
+pose = &"grip"
+
+[node name="HandL" type="Node3D" parent="Rig" unique_id=879698163]
+script = ExtResource("11_jscy8")
+skin = ExtResource("12_pm3ni")
+
+[node name="CtrlR" type="XRController3D" parent="Rig" unique_id=339736018]
+tracker = &"right_hand"
+pose = &"grip"
+
+[node name="HandR" type="Node3D" parent="Rig" unique_id=912611303]
+script = ExtResource("11_jscy8")
+left = false
+skin = ExtResource("12_pm3ni")

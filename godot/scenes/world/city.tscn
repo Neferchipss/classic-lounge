@@ -1,0 +1,58 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/skin.gd" id="1_d1vrd"]
+[ext_resource type="Material" path="res://assets/materials/M_walls.tres" id="2_durbk"]
+[ext_resource type="PackedScene" path="res://assets/world/city_walls.glb" id="3_76j3d"]
+[ext_resource type="Material" path="res://assets/materials/M_roofs.tres" id="4_0c30p"]
+[ext_resource type="PackedScene" path="res://assets/world/city_roofs.glb" id="5_oi5ei"]
+[ext_resource type="Material" path="res://assets/materials/M_ground_near.tres" id="6_wll6o"]
+[ext_resource type="PackedScene" path="res://assets/world/terrain_near.glb" id="7_rnhne"]
+[ext_resource type="Material" path="res://assets/materials/M_ground_far.tres" id="8_t3uik"]
+[ext_resource type="PackedScene" path="res://assets/world/terrain_far.glb" id="9_je20b"]
+[ext_resource type="Material" path="res://assets/materials/M_water.tres" id="10_1ph8n"]
+[ext_resource type="PackedScene" path="res://assets/world/water.glb" id="11_bt380"]
+[ext_resource type="PackedScene" path="res://assets/world/bridges.glb" id="12_aulpm"]
+[ext_resource type="Script" path="res://scripts/city_trees.gd" id="13_nxch0"]
+[ext_resource type="Material" path="res://assets/materials/M_trees.tres" id="14_sebht"]
+
+[node name="City" type="Node3D" unique_id=226144197]
+
+[node name="CityWalls" type="Node3D" parent="." unique_id=1895785754]
+script = ExtResource("1_d1vrd")
+material = ExtResource("2_durbk")
+
+[node name="Mesh" type="Node3D" parent="CityWalls" unique_id=2086044207 instance=ExtResource("3_76j3d")]
+
+[node name="CityRoofs" type="Node3D" parent="." unique_id=1560222068]
+script = ExtResource("1_d1vrd")
+material = ExtResource("4_0c30p")
+
+[node name="Mesh" type="Node3D" parent="CityRoofs" unique_id=1512939062 instance=ExtResource("5_oi5ei")]
+
+[node name="TerrainNear" type="Node3D" parent="." unique_id=617272124]
+script = ExtResource("1_d1vrd")
+material = ExtResource("6_wll6o")
+
+[node name="Mesh" type="Node3D" parent="TerrainNear" unique_id=1132362507 instance=ExtResource("7_rnhne")]
+
+[node name="TerrainFar" type="Node3D" parent="." unique_id=2034299037]
+script = ExtResource("1_d1vrd")
+material = ExtResource("8_t3uik")
+
+[node name="Mesh" type="Node3D" parent="TerrainFar" unique_id=1866700645 instance=ExtResource("9_je20b")]
+
+[node name="Water" type="Node3D" parent="." unique_id=1308563578]
+script = ExtResource("1_d1vrd")
+material = ExtResource("10_1ph8n")
+
+[node name="Mesh" type="Node3D" parent="Water" unique_id=1668721786 instance=ExtResource("11_bt380")]
+
+[node name="Bridges" type="Node3D" parent="." unique_id=1097722772]
+script = ExtResource("1_d1vrd")
+material = ExtResource("6_wll6o")
+
+[node name="Mesh" type="Node3D" parent="Bridges" unique_id=568761767 instance=ExtResource("12_aulpm")]
+
+[node name="Trees" type="Node3D" parent="." unique_id=370135105]
+script = ExtResource("13_nxch0")
+material = ExtResource("14_sebht")

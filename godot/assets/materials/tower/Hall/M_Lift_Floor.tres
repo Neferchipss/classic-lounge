@@ -1,0 +1,27 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://shaders/tower_baked.gdshader" id="1_wjrik"]
+[ext_resource type="Texture2D" path="res://assets/world/tower_pbr/textures/T_Terrace_BC.png" id="2_rtt5c"]
+[ext_resource type="Texture2D" path="res://assets/world/probes/hall.res" id="3_c755b"]
+[ext_resource type="Texture2D" path="res://assets/world/tower_bake/LM_Hall.png" id="4_imq21"]
+[ext_resource type="Texture2D" path="res://assets/world/tower_pbr/textures/T_Terrace_N.png" id="5_x2lb0"]
+[ext_resource type="Texture2D" path="res://assets/world/tower_pbr/textures/T_Terrace_ORM.png" id="6_tgtyy"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_wjrik")
+shader_parameter/env = ExtResource("3_c755b")
+shader_parameter/bc = ExtResource("2_rtt5c")
+shader_parameter/nrm = ExtResource("5_x2lb0")
+shader_parameter/orm = ExtResource("6_tgtyy")
+shader_parameter/tint = null
+shader_parameter/gain = null
+shader_parameter/flat_rough = null
+shader_parameter/rough_mul = null
+shader_parameter/metal = null
+shader_parameter/emit = null
+shader_parameter/bump = null
+shader_parameter/top_fade = null
+shader_parameter/calm_sky = 1.0
+shader_parameter/paint_mul = null
+shader_parameter/lm = ExtResource("4_imq21")
